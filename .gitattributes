@@ -1,0 +1,4 @@
+ccgo_*.go linguist-generated=true -diff
+libc/** linguist-generated=true
+internal/memory/** linguist-generated=true
+* -text

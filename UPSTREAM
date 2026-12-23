@@ -1,0 +1,5 @@
+Copied by copy.go, with only the package paths changed:
+
+modernc.org/libquickjs v0.16.0 -> pocketone.dev/quickjs
+modernc.org/libc v1.83.0 -> pocketone.dev/quickjs/libc
+modernc.org/memory v1.13.1 -> pocketone.dev/quickjs/internal/memory

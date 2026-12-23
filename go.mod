@@ -1,0 +1,14 @@
+module pocketone.dev/quickjs
+
+go 1.26.0
+
+require (
+	github.com/dustin/go-humanize v1.1.0
+	github.com/google/uuid v1.6.0
+	github.com/mattn/go-isatty v0.0.24
+	github.com/ncruces/go-strftime v1.1.0
+	golang.org/x/sys v0.49.0
+	modernc.org/mathutil v1.7.1
+)
+
+require github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
